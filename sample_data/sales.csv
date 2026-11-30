@@ -1,0 +1,29 @@
+order_id,date,product,category,quantity,unit_price,cost,region
+NG-001,2025-01-03,Grain Pack,Pantry,2,18000,11200,Lagos
+NG-002,2025-01-04,Household Soap,Home care,5,2400,1300,Abuja
+NG-003,2025-01-05,Red Palm Oil,Pantry,1,12500,8500,Port Harcourt
+NG-004,2025-01-06,Grain Pack,Pantry,3,18000,11200,Lagos
+NG-005,2025-01-08,Storage Basket,Household,1,9500,5600,Kano
+NG-006,2025-01-10,Household Soap,Home care,4,2400,1300,Abuja
+NG-007,2025-01-12,Red Palm Oil,Pantry,2,12500,8500,Port Harcourt
+NG-008,2025-01-15,Grain Pack,Pantry,1,18000,11200,Lagos
+NG-009,2025-02-02,Storage Basket,Household,2,9500,5600,Kano
+NG-010,2025-02-04,Household Soap,Home care,3,2400,1300,Abuja
+NG-011,2025-02-09,Red Palm Oil,Pantry,1,13000,8800,Port Harcourt
+NG-012,2025-02-13,Grain Pack,Pantry,2,18500,11200,Lagos
+NG-013,2025-02-16,Storage Basket,Household,2,9800,5600,Kano
+NG-014,2025-02-19,Household Soap,Home care,6,2500,1300,Abuja
+NG-015,2025-02-21,Red Palm Oil,Pantry,2,13000,8800,Port Harcourt
+NG-016,2025-03-01,Grain Pack,Pantry,4,18500,11200,Lagos
+NG-017,2025-03-03,Household Soap,Home care,5,2500,1300,Abuja
+NG-018,2025-03-05,Storage Basket,Household,3,9800,5600,Kano
+NG-019,2025-03-08,Red Palm Oil,Pantry,2,13000,8800,Port Harcourt
+NG-020,2025-03-14,Grain Pack,Pantry,2,19000,11500,Lagos
+NG-021,2025-03-17,Household Soap,Home care,8,2500,1300,Abuja
+NG-022,2025-03-20,Red Palm Oil,Pantry,1,13500,9000,Port Harcourt
+NG-023,2025-03-24,Storage Basket,Household,1,10000,5800,Kano
+NG-024,2025-04-02,Grain Pack,Pantry,3,19000,11500,Lagos
+NG-025,2025-04-06,Household Soap,Home care,5,2600,1350,Abuja
+NG-026,2025-04-12,Red Palm Oil,Pantry,2,13500,9000,Port Harcourt
+NG-027,2025-04-20,Storage Basket,Household,2,10000,5800,Kano
+
